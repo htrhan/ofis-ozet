@@ -1,0 +1,1 @@
+{ "name": "Ofis Takip", "short_name": "Ofis Takip", "start_url": "./", "display": "standalone", "background_color": "#f9f9fe", "theme_color": "#ffffff", "lang": "tr", "icons": [{ "src": "simge.png", "sizes": "any", "type": "image/png" }] }
